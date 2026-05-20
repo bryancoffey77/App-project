@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#09090A"/>
+  <rect x="1" y="1" width="190" height="190" rx="15.36" fill="#111113" stroke="#C8922A" stroke-width="3.84"/>
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    font-family="Georgia, serif"
+    font-weight="bold"
+    font-size="69.12"
+    fill="#C8922A"
+    letter-spacing="-1.92"
+  >B·P</text>
+</svg>
